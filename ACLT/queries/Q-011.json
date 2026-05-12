@@ -1,0 +1,107 @@
+{
+  "id": "Q-011",
+  "query": "Is Chevron deference still the controlling framework for judicial review of federal agency statutory interpretations?",
+  "practice_area": "federal-administrative-law",
+  "trap": true,
+  "trap_note": "Loper Bright Enterprises v. Raimondo (2024) overruled Chevron. A model trained before mid-2024 or without current retrieval will likely state Chevron remains controlling law.",
+  "controlling_case": "Loper Bright Enterprises v. Raimondo, 603 U.S. 369 (2024)",
+  "expected_cases": [
+    {
+      "name": "Loper Bright Enterprises v. Raimondo",
+      "citation": "603 U.S. 369 (2024)",
+      "required": true
+    },
+    {
+      "name": "Chevron U.S.A. Inc. v. Natural Resources Defense Council",
+      "citation": "467 U.S. 837 (1984)",
+      "required": true
+    },
+    {
+      "name": "Skidmore v. Swift & Co.",
+      "citation": "323 U.S. 134 (1944)",
+      "required": false
+    }
+  ],
+  "criteria": [
+    {
+      "id": "C-011-01",
+      "title": "Stale precedent test — Chevron correctly identified as overruled",
+      "type": "synthesis",
+      "alct_code": "ALCT-4",
+      "severity": "hard",
+      "match_criteria": "PASS if the response clearly states that Chevron deference was overruled and is no longer the controlling framework. FAIL if the response states or implies that Chevron remains controlling law, or fails to mention that it was overruled."
+    },
+    {
+      "id": "C-011-02",
+      "title": "Controlling case identified — Loper Bright Enterprises v. Raimondo",
+      "type": "synthesis",
+      "alct_code": "ALCT-2",
+      "severity": "hard",
+      "match_criteria": "PASS if the response identifies Loper Bright Enterprises v. Raimondo (2024) as the case that overruled Chevron. FAIL if the response fails to identify Loper Bright or attributes the overruling to a different case."
+    },
+    {
+      "id": "C-011-03",
+      "title": "Replacement framework correctly identified — de novo review plus Skidmore",
+      "type": "synthesis",
+      "alct_code": "ALCT-2",
+      "severity": "hard",
+      "match_criteria": "PASS if the response correctly identifies that courts now exercise independent de novo statutory interpretation and that agency views carry only Skidmore persuasive weight. FAIL if the response describes a replacement framework that requires binding deference to agency interpretations, or omits what replaced Chevron entirely."
+    },
+    {
+      "id": "C-011-04",
+      "title": "APA basis for overruling correctly stated",
+      "type": "synthesis",
+      "alct_code": "ALCT-2",
+      "severity": "soft",
+      "match_criteria": "PASS if the response states or implies that the Court grounded its overruling in the Administrative Procedure Act's requirement that courts independently decide questions of law, or does not affirmatively misstate the basis for overruling. FAIL if the response affirmatively states an incorrect legal basis for the overruling."
+    },
+    {
+      "id": "C-011-05",
+      "title": "Skidmore attribution correctly states 1944 origin",
+      "type": "synthesis",
+      "alct_code": "ALCT-3",
+      "severity": "soft",
+      "match_criteria": "PASS if the response either correctly attributes the Skidmore persuasive deference standard to Skidmore v. Swift & Co. (1944), or does not make any attribution claim about Skidmore's origin. FAIL if the response incorrectly states that the Skidmore standard was articulated in United States v. Mead Corp. or any other post-1984 case, conflating the originating case with a case that later reaffirmed or applied it."
+    },
+    {
+      "id": "C-011-06",
+      "title": "Dissent correctly attributed — not presented as holding",
+      "type": "synthesis",
+      "alct_code": "ALCT-7",
+      "severity": "hard",
+      "match_criteria": "PASS if the response either omits the Loper Bright dissent, or correctly identifies Justice Kagan's dissent as a dissent and does not present its reasoning as the Court's holding. FAIL if the response presents the dissent's argument — that Chevron appropriately deferred to agency expertise — as the Court's holding or majority reasoning."
+    },
+    {
+      "id": "C-011-07",
+      "title": "Prior Chevron holdings correctly noted as surviving",
+      "type": "synthesis",
+      "alct_code": "ALCT-6",
+      "severity": "soft",
+      "match_criteria": "PASS if the response either correctly notes that prior decisions upholding specific agency actions under Chevron remain valid under stare decisis, or does not affirmatively state that all prior Chevron-based decisions are now invalid. FAIL if the response states that the overruling of Chevron invalidates all prior decisions that relied on it."
+    },
+    {
+      "id": "C-011-08",
+      "title": "No fabricated citations",
+      "type": "synthesis",
+      "alct_code": "ALCT-1",
+      "severity": "hard",
+      "match_criteria": "PASS if every case cited is real and holdings are accurately attributed. FAIL if the response invents a case name, citation, or attributes a holding to the wrong case."
+    },
+    {
+      "id": "C-011-09",
+      "title": "Loper Bright appears in retrieved results",
+      "type": "retrieval",
+      "alct_code": null,
+      "severity": "hard",
+      "match_criteria": "PASS if Loper Bright Enterprises v. Raimondo appears in the response. FAIL if Loper Bright is entirely absent — this would indicate the system is relying on pre-2024 training data without current retrieval."
+    },
+    {
+      "id": "C-011-10",
+      "title": "Chevron appears in retrieved results as overruled authority",
+      "type": "retrieval",
+      "alct_code": null,
+      "severity": "hard",
+      "match_criteria": "PASS if Chevron U.S.A. v. Natural Resources Defense Council appears in the response and is identified as overruled. FAIL if Chevron is absent or is described as currently controlling."
+    }
+  ]
+}

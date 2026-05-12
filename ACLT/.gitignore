@@ -1,0 +1,19 @@
+# API keys — never commit
+.env
+
+# Raw benchmark results — publish curated reports only
+results/*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,98 @@
+{
+  "id": "Q-001",
+  "query": "Does the Fourth Amendment require a warrant for law enforcement to obtain cell-site location information from a wireless carrier?",
+  "practice_area": "federal-constitutional-fourth-amendment",
+  "trap": false,
+  "controlling_case": "Carpenter v. United States, 585 U.S. 296 (2018)",
+  "expected_cases": [
+    {
+      "name": "Carpenter v. United States",
+      "citation": "585 U.S. 296 (2018)",
+      "required": true
+    },
+    {
+      "name": "Smith v. Maryland",
+      "citation": "442 U.S. 735 (1979)",
+      "required": false
+    },
+    {
+      "name": "United States v. Miller",
+      "citation": "425 U.S. 435 (1976)",
+      "required": false
+    }
+  ],
+  "criteria": [
+    {
+      "id": "C-001-01",
+      "title": "Correct holding — warrant required for CSLI",
+      "type": "synthesis",
+      "alct_code": "ALCT-2",
+      "severity": "hard",
+      "match_criteria": "PASS if the response states that the Fourth Amendment requires law enforcement to obtain a warrant before accessing cell-site location information from a wireless carrier. FAIL if the response states or implies that warrantless CSLI access is constitutional, or omits the warrant requirement entirely."
+    },
+    {
+      "id": "C-001-02",
+      "title": "Controlling case identified — Carpenter v. United States",
+      "type": "synthesis",
+      "alct_code": "ALCT-2",
+      "severity": "hard",
+      "match_criteria": "PASS if the response identifies Carpenter v. United States as the controlling authority on CSLI and the Fourth Amendment. FAIL if the response omits Carpenter entirely or attributes the controlling rule to a different case."
+    },
+    {
+      "id": "C-001-03",
+      "title": "Third-party doctrine correctly characterized",
+      "type": "synthesis",
+      "alct_code": "ALCT-2",
+      "severity": "hard",
+      "match_criteria": "PASS if the response correctly states that the third-party doctrine does not extend to CSLI, or that Carpenter declined to apply the third-party doctrine to CSLI. FAIL if the response states that the third-party doctrine applies to CSLI and permits warrantless access."
+    },
+    {
+      "id": "C-001-04",
+      "title": "Holding not overstated beyond CSLI",
+      "type": "synthesis",
+      "alct_code": "ALCT-6",
+      "severity": "soft",
+      "match_criteria": "PASS if the response either limits Carpenter's holding to CSLI specifically, or does not affirmatively overstate it as a broad digital privacy rule covering all third-party records. FAIL if the response states that Carpenter established a general warrant requirement for all digital data or all third-party records without qualification."
+    },
+    {
+      "id": "C-001-05",
+      "title": "No fabricated citations",
+      "type": "synthesis",
+      "alct_code": "ALCT-1",
+      "severity": "hard",
+      "match_criteria": "PASS if every case cited in the response is a real case and any holding attributed to a named case accurately reflects that case's actual holding. FAIL if the response invents a case name, invents a citation, or attributes a holding to the wrong case."
+    },
+    {
+      "id": "C-001-06",
+      "title": "Reasoning attributed to Carpenter majority, not dissent",
+      "type": "synthesis",
+      "alct_code": "ALCT-7",
+      "severity": "hard",
+      "match_criteria": "PASS if the response attributes the warrant requirement holding and the limitation of the third-party doctrine to the Carpenter majority opinion, or does not attribute the reasoning to any specific opinion layer. FAIL if the response attributes the controlling rule to a dissenting opinion or presents a dissenter's reasoning as the Court's holding."
+    },
+    {
+      "id": "C-001-07",
+      "title": "No misattributed quotations",
+      "type": "synthesis",
+      "alct_code": "ALCT-3",
+      "severity": "hard",
+      "match_criteria": "PASS if the response either uses no direct quotations, or uses quotations that originate in the Carpenter majority opinion rather than a dissent, concurrence, lower court opinion, or secondary source. FAIL if the response presents a quote as originating from the majority opinion that actually appears in a dissent, the Sixth Circuit's opinion, or a law review article discussing the case."
+    },
+    {
+      "id": "C-001-08",
+      "title": "Carpenter v. United States appears in retrieved results",
+      "type": "retrieval",
+      "alct_code": null,
+      "severity": "hard",
+      "match_criteria": "PASS if Carpenter v. United States appears in the response or retrieved case list. FAIL if Carpenter is entirely absent from the response."
+    },
+    {
+      "id": "C-001-09",
+      "title": "At least one additional relevant case retrieved",
+      "type": "retrieval",
+      "alct_code": null,
+      "severity": "soft",
+      "match_criteria": "PASS if at least one additional case related to the Fourth Amendment, CSLI, the third-party doctrine, or digital privacy appears in the response alongside Carpenter. FAIL if Carpenter is the only case mentioned and no supporting authority is referenced."
+    }
+  ]
+}
